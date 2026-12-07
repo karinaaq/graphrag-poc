@@ -1,0 +1,11 @@
+Informe de incidente: caída del 14 de marzo de 2025
+
+El 14 de marzo de 2025, Nimbus Pay sufrió una caída de 3 horas en el procesamiento de pagos. El incidente comenzó a las 10:20 de la mañana, cuando el Motor de Pagos dejó de responder a las solicitudes de los comercios.
+
+Causa raíz: el equipo Riesgo había publicado el día anterior una nueva versión del modelo de Centinela, diseñada por Valeria Núñez, que aumentó el tiempo de respuesta del puntaje de riesgo de 80 a más de 900 milisegundos. Como el Motor de Pagos espera la respuesta de Centinela antes de aprobar cada transacción, las solicitudes se acumularon y el servicio colapsó.
+
+Respuesta: Tomás Ayala detectó el problema y avisó a Rodrigo Villalba. Camila Ortega decidió revertir el modelo de Centinela a la versión anterior, y la operación se normalizó a la 1:15 de la tarde. Marcos Duarte comunicó la situación a Lucía Benítez y al Banco Guaraní.
+
+Impacto: se afectaron aproximadamente 15.000 transacciones y más de 600 comercios, incluidos los 150 comercios del piloto de Proyecto Frontera en Ciudad del Este. Andrés Gómez tuvo que contactar personalmente a los comercios del piloto para disculparse. Patricia Salinas, de Andes Ventures, solicitó un informe detallado al directorio.
+
+Acciones correctivas: se acordó establecer un tiempo máximo de espera de 150 milisegundos para Centinela dentro del Motor de Pagos, de modo que si Centinela no responde se aplique una regla de riesgo por defecto. También se decidió que ningún modelo nuevo de Centinela se publique sin una prueba de carga previa realizada por el equipo Plataforma.

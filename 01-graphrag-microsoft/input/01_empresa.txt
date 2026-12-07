@@ -1,0 +1,12 @@
+Nimbus Pay: perfil de la empresa
+
+Nimbus Pay es una fintech fundada en 2019 en Asunción, Paraguay, por Lucía Benítez y Marcos Duarte. La empresa ofrece una billetera digital y pagos con código QR para comercios pequeños. Su oficina principal está en Asunción y tiene una oficina secundaria en Ciudad del Este, orientada al comercio fronterizo.
+
+Lucía Benítez es la CEO y se encarga de la estrategia y de las relaciones con inversores. Marcos Duarte es el CTO y lidera toda la ingeniería. En 2022, Nimbus Pay cerró una ronda de inversión Serie A de 8 millones de dólares liderada por el fondo Andes Ventures. La representante de Andes Ventures en el directorio es Patricia Salinas.
+
+La empresa se organiza en tres equipos principales:
+- El equipo Plataforma, dirigido por Rodrigo Villalba, que mantiene la infraestructura en la nube y el servicio Motor de Pagos.
+- El equipo Riesgo, dirigido por Camila Ortega, que desarrolla el sistema antifraude llamado Centinela.
+- El equipo Comercios, dirigido por Andrés Gómez, que gestiona la relación con los comercios y la app para vendedores.
+
+Nimbus Pay procesa en promedio 120.000 transacciones diarias y trabaja con más de 4.000 comercios en Paraguay. Su proveedor de nube es Amazon Web Services, y su banco liquidador es el Banco Guaraní.

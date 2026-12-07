@@ -1,0 +1,9 @@
+Personas clave y planes 2025
+
+Tomás Ayala es ingeniero senior y trabaja en el equipo Plataforma desde 2020. Antes trabajó en el Banco Guaraní, donde conoció a Marcos Duarte. Es la persona que más conoce las integraciones bancarias del Motor de Pagos, por eso apoya también a Proyecto Frontera.
+
+Valeria Núñez es científica de datos del equipo Riesgo y estudió en la Universidad Nacional de Asunción. Lidera la investigación de nuevos modelos para Centinela y colabora con Rodrigo Villalba para definir pruebas de rendimiento después del incidente de marzo.
+
+Camila Ortega, directora de Riesgo, reporta directamente a Marcos Duarte. Rodrigo Villalba y Andrés Gómez también reportan a Marcos Duarte, aunque Andrés Gómez trabaja de forma muy cercana con Lucía Benítez en los temas comerciales.
+
+Plan 2025: Nimbus Pay planea expandir Proyecto Frontera a 1.000 comercios en Paraguay y abrir una operación en Encarnación. Lucía Benítez negocia con Patricia Salinas y Andes Ventures una ronda Serie B. Un riesgo identificado por el directorio es la dependencia de Tomás Ayala, ya que concentra el conocimiento del Motor de Pagos y de las integraciones con Banco Guaraní y Rio Cobranças. Marcos Duarte propuso contratar a dos ingenieros adicionales para el equipo Plataforma y documentar las integraciones críticas.

@@ -1,0 +1,13 @@
+Proyectos tecnológicos de Nimbus Pay
+
+Motor de Pagos
+El Motor de Pagos es el servicio central que autoriza y registra cada transacción. Lo mantiene el equipo Plataforma bajo la dirección de Rodrigo Villalba. Está desplegado en Amazon Web Services y se integra con el Banco Guaraní para la liquidación diaria. Cada transacción pasa por Centinela antes de ser aprobada. El ingeniero Tomás Ayala es el responsable técnico principal del Motor de Pagos.
+
+Centinela
+Centinela es el sistema antifraude de Nimbus Pay, desarrollado por el equipo Riesgo de Camila Ortega. Utiliza modelos de aprendizaje automático para asignar un puntaje de riesgo a cada pago en menos de 80 milisegundos. La científica de datos Valeria Núñez diseñó el modelo principal de detección. Centinela depende del Motor de Pagos para recibir los eventos y devolver el puntaje de riesgo.
+
+Proyecto Frontera
+Proyecto Frontera es una iniciativa lanzada en 2024 para permitir pagos entre Paraguay y Brasil usando el sistema Pix. Lo lidera Andrés Gómez, del equipo Comercios, con apoyo técnico de Tomás Ayala. Nimbus Pay firmó un acuerdo con la empresa brasileña Rio Cobranças para habilitar la conversión de moneda. Proyecto Frontera se piloteó primero en la oficina de Ciudad del Este, con 150 comercios.
+
+App Vendedor
+La App Vendedor es la aplicación móvil que usan los comercios para cobrar con QR y ver sus ventas. La mantiene el equipo Comercios. Se conecta directamente con el Motor de Pagos.
